@@ -1,4 +1,4 @@
-This is a repository for the test suite for UVAtlas on [CodePlex](http://go.microsoft.com/fwlink/?LinkID=512686) and [GitHub](https://github.com/Microsoft/UVAtlas).
+This is a repository for the test suite for UVAtlas on [GitHub](https://github.com/Microsoft/UVAtlas).
 
 # Setup
 
