@@ -6,6 +6,7 @@ This is a repository for the test suite for UVAtlas on [CodePlex](http://go.micr
 * `git clone https://github.com/Microsoft/UVAtlas.git`
 * `cd UVAtlas`
 * `git clone https://github.com/walbourn/uvatlastest.git Tests`
+* `git clone https://github.com/Microsoft/UVAtlas.wiki.git wiki`
 
 # Media
 
