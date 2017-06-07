@@ -10,4 +10,4 @@ This is a repository for the test suite for UVAtlas on [CodePlex](http://go.micr
 
 # Media
 
-Test media is not included in the repository, so most of these tests will fail without access to the media server.
+Test media is not included in the repository, so most of these tests will fail without access to the media server. A copy of these test files are hosted [here](https://github.com/walbourn/directxtexmedia) and [here](https://github.com/walbourn/directxmeshmedia).
