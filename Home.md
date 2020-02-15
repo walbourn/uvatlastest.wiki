@@ -4,10 +4,12 @@ This is a repository for the test suite for UVAtlas on [GitHub](https://github.c
 
 * `cd mypath`
 * `git clone https://github.com/Microsoft/UVAtlas.git`
+* `git clone https://github.com/Microsoft/DirectXMesh.git`
+ * `git clone https://github.com/Microsoft/DirectXTex.git`
 * `cd UVAtlas`
 * `git clone https://github.com/walbourn/uvatlastest.git Tests`
 * `git clone https://github.com/Microsoft/UVAtlas.wiki.git wiki`
 
 # Media
 
-Test media is not included in the repository, so most of these tests will fail without access to the media server. A copy of these test files are hosted [here](https://github.com/walbourn/directxtexmedia) and [here](https://github.com/walbourn/directxmeshmedia).
+Test media is not included in the repository. A copy of these test files are hosted [here](https://github.com/walbourn/directxtexmedia) and [here](https://github.com/walbourn/directxmeshmedia).
