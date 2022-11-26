@@ -16,7 +16,7 @@ Create an environment variable ``DIRECTXTEX_MEDIA_PATH`` to point to the clone o
 
 # CMake
 
-The CMake project is set up to use CTest and multi-directory building. To build the test suite, open the 'root' ``CMakeLists.txt`` from the **UVAtlas** library after configuring the directories above.
+The CMake project is set up to use CTest and multi-directory building. To build the test suite, open the 'root' ``CMakeLists.txt`` from the **UVAtlas** library after setting up the directories above.
 
 # Media
 
