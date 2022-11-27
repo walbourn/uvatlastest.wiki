@@ -18,6 +18,8 @@ Create an environment variable ``DIRECTXTEX_MEDIA_PATH`` to point to the clone o
 
 The CMake project is set up to use CTest and multi-directory building. To build the test suite, open the 'root' ``CMakeLists.txt`` from the **UVAtlas** library after setting up the directories above.
 
+> If using MinGW, the toolset is assumed to be located at ``c:\mingw32`` or ``c:\mingw64`` in the CMakePresets.
+
 # Media
 
 Test media is not included in the repository. A copy of these test files are hosted [here](https://github.com/walbourn/directxtexmedia) and [here](https://github.com/walbourn/directxmeshmedia).
