@@ -2,17 +2,33 @@ This is a repository for the test suite for UVAtlas on [GitHub](https://github.c
 
 # Setup
 
-* `cd mypath`
-* `git clone https://github.com/walbourn/directxmeshmedia.git`  (requires git-LFS)
-* `git clone https://github.com/walbourn/directxtexmedia.git`  (requires git-LFS)
-* `git clone https://github.com/Microsoft/UVAtlas.git`
-* `cd UVAtlas`
-* `git clone https://github.com/walbourn/uvatlastest.git Tests`
-* `git clone https://github.com/Microsoft/UVAtlas.wiki.git wiki`
+* Install git
+* Install and initialize git-LFS
+* Install CMake, Ninja, and MSVC or clang/LLVM for Windows
+
+```
+git clone https://github.com/walbourn/directxmeshmedia.git
+git clone https://github.com/walbourn/directxtexmedia.git
+git clone https://github.com/Microsoft/UVAtlas.git
+cd UVAtlas
+git clone https://github.com/walbourn/uvatlastest.git Tests
+git clone https://github.com/Microsoft/UVAtlas.wiki.git wiki
+```
 
 Create an environment variable ``DIRECTXMESH_MEDIA_PATH`` to point to the clone of **directxmeshmedia**.
 
 Create an environment variable ``DIRECTXTEX_MEDIA_PATH`` to point to the clone of **directxtexmedia**.
+
+# Running tests
+
+CTest is supported
+
+```
+cd UVAtlas
+cmake --preset=x64-Debug
+cmake build out\build\x64-Debug
+ctest --preset=x64-Debug
+```
 
 # CMake
 
